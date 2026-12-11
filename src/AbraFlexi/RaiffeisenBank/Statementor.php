@@ -143,7 +143,7 @@ class Statementor extends BankClient
                     $this->setDataValue('vypisCisDokl', $statementXML->BkToCstmrStmt->Stmt->Id);
                     $this->setDataValue('cisSouhrnne', $statementXML->BkToCstmrStmt->Stmt->LglSeqNb);
                     $success = $this->insertTransactionToAbraFlexi($success);
-                    $imported[$this->getRecordIdent()] = $this->getDataValue('buc').' '.$this->getDataValue('sumOsv').' '.$this->getDataValue('mena');
+                    $imported[(string) $this->getRecordIdent()] = $this->getDataValue('buc').' '.$this->getDataValue('sumOsv').' '.$this->getDataValue('mena');
                 }
             }
 
